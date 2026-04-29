@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav><!-- Barra de navegación -->
+            <img class="Logo" src="immg/ias full.jpg" alt="IAS Logo" />
+            <ul>
+                <li><a href="index.html">Incio</a></li>
+                <li><a href="sobre.html">Sobre IAS</a></li>
+                <li><a href="funcion.html">Función</a></li>
+            </ul>
+        </nav>
+        <audio autoplay loop>
+            <!-- Audio de ambientación -->
+            <source src="immg/jazz.mp3" type="audio/mpeg" />
+        </audio>
+    </header>
+    <main>
+        <section>
+            <h2>Contactos</h2>
+            <div class="Información de Contactos"><!-- Información de Contactos -->
+                <address class="dirección">Dirección: Los Ándes 2212</address>
+                Teléfono:+54 9 3718-659967
+                <address> Correo Electrónico: <a class="Correo" href="info@ias.gob.ar">info@ias.gob.ar </address>
+
+            </div>
+            <div class="Formulario"> <!-- Formulario Interactivo -->
+                <form id="formulario-contacto" action="#" method="post">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" placeholder="Ingrese su nombre" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Ingrese su email" required>
+
+                    <label for="teléfono">Teléfono:</label>
+                    <input type="tel" id="teléfono" placeholder="Ingrese su teléfono" required>
+            </div>
+            <div class="Selección">
+                <!-- Selección -->
+                <label for="consulta">Motivo de consulta:</label>
+                <select name="consulta" id=consulta">
+                    <option value="" disabled selected>Tipo de Consulta:</option>
+                    <option value="Resultados de sorteos">Resultados de sorteos</option>
+                    <option value="Reclamos o denuncias">Reclamos o denuncias</option>
+                    <option value="Medios de pago y cobro de premios">Medios de pago y cobro de premios</option>
+                </select>
+                Mensaje: <textarea name="Mensaje" id="Mensaje" placeholder="Ingrese su mensaje"></textarea>
+                <button type="submit">Enviar</button>
+                </form>
+            </div>
+            <details>
+                <summary>Horarios de atención extendidos</summary>
+                <div>
+                    (Receso/Verano)
+                    Lunes a Viernes: aprox. 08:00 a 19:45 (Algunas áreas solo hasta las 14:00)
+                </div>
+            </details>
+
+            <img src="" alt="Ubicación del IAS">
+
+        </section>
+    </main>
+
+    <footer>Derechos de autor - ©2026</footer> <!-- Pie de página -->
+</body>
+
+</html>
